@@ -1,2 +1,6 @@
-# CodeAlpha_Calculator
-A simple calculator with basic operations like addition, subtraction, multiplication, and division.
+# CodeAlpha Calculator
+
+🔴 Live Demo:  
+https://quanta1910.github.io/CodeAlpha_Calculator/
+
+Simple and responsive calculator built using HTML, CSS and JavaScript.
